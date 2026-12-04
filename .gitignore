@@ -1,0 +1,10 @@
+# OS / Mobile trash & thumbnails
+**/.trashed-*
+**/Thumbs.db
+**/.DS_Store
+**/desktop.ini
+
+# Audio/Video editor temp cache files
+**/*.sfk
+**/*.pek
+**/*.cfa
